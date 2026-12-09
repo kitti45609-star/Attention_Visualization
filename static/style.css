@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+    color: #252b45;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #5145a5;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.translator,
+.heatmap-section {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #5145a5;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #7867d8;
+}
+
+button {
+    background: #6355c7;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 9px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #493ca5;
+}
+
+.result {
+    margin-top: 20px;
+    background: #f4f2ff;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 55px;
+    line-height: 1.6;
+}
+
+#heatmap {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.heatmap-table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 400px;
+    text-align: center;
+}
+
+.heatmap-table th,
+.heatmap-table td {
+    padding: 10px;
+    border: 1px solid #eee;
+}
+
+.heatmap-table th {
+    background: #f4f2ff;
+    color: #5145a5;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .translator,
+    .heatmap-section {
+        padding: 18px;
+    }
+}
+

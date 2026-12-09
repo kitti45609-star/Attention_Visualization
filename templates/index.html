@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attention Visualizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Attention Visualizer</h1>
+        <p>Neural Machine Translation with Attention</p>
+    </header>
+
+    <section class="translator">
+        <h2>English to French Translator</h2>
+
+        <textarea id="sentence"
+            placeholder="Enter an English sentence..."></textarea>
+
+        <button onclick="translateText()">Translate</button>
+
+        <div id="result" class="result">
+            Your translation will appear here.
+        </div>
+    </section>
+
+    <section class="heatmap-section">
+        <h2>Attention Heatmap</h2>
+        <p>Explore how the model focuses on source words.</p>
+
+        <div id="heatmap">
+            <p>Your attention visualization will appear here.</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
